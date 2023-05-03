@@ -20,4 +20,4 @@
 * [React-multi-carousel:](https://www.npmjs.com/package/react-multi-carousel) Para crear y personalizar carruseles. 
 * [Sweetalert2:](https://sweetalert2.github.io/) Para las alertas y confirmaciones que se muestran.
 
-# Caracteristicas
+# Características
